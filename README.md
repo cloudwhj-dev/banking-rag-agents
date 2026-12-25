@@ -164,10 +164,6 @@ This project was developed as part of an RMIT University Bachelor of Computer Sc
 
 The agents and indexers follow a shared architectural structure established by the team. Some shared implementation code originated from my teammates.
 
-**Team members:** [Add names with their permission]
-
-**AI-assisted development:** [Describe how AI tools were used during development.]
-
 ## Disclaimer
 
 This repository is provided for educational and portfolio purposes. It is not an official banking service, a production-ready financial chatbot or a source of financial advice.
