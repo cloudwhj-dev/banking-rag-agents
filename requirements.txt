@@ -1,0 +1,6 @@
+opensearch-py
+python-dotenv
+sentence-transformers
+langchain
+langchain-core
+langchain-ollama
